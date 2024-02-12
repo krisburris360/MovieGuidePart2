@@ -43,3 +43,22 @@ def main():
     while True:
         display_menu()
         choice = input("Enter your choice: ")
+        
+        if choice == "list":
+            display_titles(movie_list)
+        elif choice == "add":
+            new_title = input("Enter the movie title: ")
+            add_title(movie_list, new_title, movie_file)
+            display_titles(movie_list)
+        elif choice == "delete":
+            display_titles(movie_list)
+            index = int(input("Enter the number of the movie title you would like to delete: "))
+            delete_title(movie_list, index, movie_file)
+            display_titles(movie_list)
+        elif choice == "exit":
+            print("Exiting program")
+            break
+        else:
+            print("Invalid choice, please try again.")
+            
+if __name__ == "__main__"
