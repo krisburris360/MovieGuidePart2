@@ -27,7 +27,7 @@ def add_title(movie_list, title, file_name):
         file.write(title + "\n")
     print(f"\n{title} has been added to the list.")
     
-def delete_title(movie_list, title, file_name):
+def delete_title(movie_list, index, file_name):
     if 1 <= index <= len(movie_list):
         deleted_title = movie_list.pop(index - 1)
         with open(file_name, "w") as file:
