@@ -37,7 +37,7 @@ def delete_title(movie_list, title, file_name):
         print("\nInvalid index number. No movie was deleted.")
         
 def main():
-    movie_file = "movie.txt"
+    movie_file = "movies.txt"
     movie_list = populate_list(movie_file)
     
     while True:
